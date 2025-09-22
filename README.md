@@ -1,2 +1,2 @@
-# calculator.py
-my file create is use of help in ai tool
+# responsive.html , responsible. css
+my file create is use of help in vs code
